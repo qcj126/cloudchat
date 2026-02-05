@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "name": "minio.client",
+      "type": "com.cherry.manage.MinIOConfig",
+      "sourceType": "com.cherry.manage.MinIOConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "minio.client.access-key",
+      "type": "java.lang.String",
+      "sourceType": "com.cherry.manage.MinIOConfig"
+    },
+    {
+      "name": "minio.client.bucket-name",
+      "type": "java.lang.String",
+      "sourceType": "com.cherry.manage.MinIOConfig"
+    },
+    {
+      "name": "minio.client.endpoint",
+      "type": "java.lang.String",
+      "sourceType": "com.cherry.manage.MinIOConfig"
+    },
+    {
+      "name": "minio.client.file-host",
+      "type": "java.lang.String",
+      "sourceType": "com.cherry.manage.MinIOConfig"
+    },
+    {
+      "name": "minio.client.secret-key",
+      "type": "java.lang.String",
+      "sourceType": "com.cherry.manage.MinIOConfig"
+    }
+  ],
+  "hints": []
+}
